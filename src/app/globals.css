@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #0B2339;
+  --color-brand-cyan: #00c2cb;
+  --color-brand-cyan-hover: #00a4ac;
+  --color-brand-dark: #081a2b;
+  --color-brand-text: #a0aec0;
+}
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0B2339;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
